@@ -57,6 +57,4 @@ Conceitos básicos são a **base de tudo** em programação e desenvolvimento we
 
 Este projeto é mais do que um clone de UI - é uma **oportunidade de aprender** como plataformas reais são construídas. Dedique tempo a entender cada linha de código, cada propriedade CSS. Os conceitos que você aprende aqui serão a base para qualquer coisa que desenvolva no futuro.
 
-**Lembre-se: Pressa é inimiga da qualidade. Estude com calma, pratique muito, e domine os fundamentos!**
-
 ---
