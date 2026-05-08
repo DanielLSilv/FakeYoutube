@@ -60,5 +60,3 @@ Este projeto é mais do que um clone de UI - é uma **oportunidade de aprender**
 **Lembre-se: Pressa é inimiga da qualidade. Estude com calma, pratique muito, e domine os fundamentos!**
 
 ---
-
-**Desenvolvido com ❤️ como exercício educacional**
